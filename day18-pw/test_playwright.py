@@ -27,7 +27,7 @@ def test_verifyTitle(page:Page,base_url):
     # page.goto()-->used to launch browser,pass url of application and
     #pw provides own assertions
     # default browser is chrome
-    #which brs do u want execute ,exeute parallel or serial ,headless mode or headed mode through cmd line
+    #which brs do u want execute ,execute parallel or serial ,headless mode or headed mode through cmd line
     # 2 modes of execution headless mode and headed mode,default mode is headless mode without ui,it executes backend
     # headed mode with UI ,executes with UI
     # headless -Without UI
