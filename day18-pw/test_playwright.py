@@ -17,6 +17,7 @@ def test_verifyPageUrl(page:Page,base_url):
 def test_verifyTitle(page:Page,base_url):
     page.goto(base_url)
     expect(page).to_have_title("Instagram")
+    page.wait_for_timeout(3000)
 
 
 
