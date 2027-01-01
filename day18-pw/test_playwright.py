@@ -22,7 +22,7 @@ def test_verifyTitle(page:Page,base_url):
 
 
 
-
+#few points about playwright
     # 1 launch browser
     # page.goto()-->used to launch browser,pass url of application and
     #pw provides own assertions
